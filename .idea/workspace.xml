@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fc950731-9317-4cbe-a6ee-29c3ce3c136d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/dto/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/response/Response.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/build.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/push.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/GuavaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/ThreadPoolConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/ThreadPoolConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/mybatis/config/mybatis-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/mybatis/mapper/frame_case_mapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/test/java/cn/xpeanut/ai/test/ApiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/port/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/aggregate/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/entity/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/valobj/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/aggregate/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/entity/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/valobj/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/adapter/port/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/dao/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/dao/po/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/gateway/dto/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/gateway/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/redis/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/http/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/job/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/listener/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/common/Constants.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/enums/ResponseCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/exception/AppException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/start.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/stop.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-app.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment-aliyun.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/xfg-frame-archetype.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\maven\testRepo" />
+        <option name="mavenHome" value="D:\apache-maven\apache-maven-3.9.9" />
+        <option name="userSettingsFile" value="D:\apache-maven\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3BL6dNW4bHvf310fCyc3bM9t1av" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="ai-agent-scaffold-app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.xpeanut.ai.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fc950731-9317-4cbe-a6ee-29c3ce3c136d" name="Changes" comment="" />
+      <created>1774256090242</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774256090242</updated>
+      <workItem from="1774256091295" duration="1033000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>

@@ -4,77 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fc950731-9317-4cbe-a6ee-29c3ce3c136d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/dto/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-api/src/main/java/cn/xpeanut/ai/api/response/Response.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/build.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/push.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/GuavaConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/ThreadPoolConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/ThreadPoolConfigProperties.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/config/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/java/cn/xpeanut/ai/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-dev.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-prod.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application-test.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/logback-spring.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/mybatis/config/mybatis-config.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/main/resources/mybatis/mapper/frame_case_mapper.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/test/java/cn/xpeanut/ai/test/ApiTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/port/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/adapter/repository/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/aggregate/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/entity/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/model/valobj/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/xxx/service/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/adapter/repository/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/aggregate/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/entity/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/model/valobj/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-domain/src/main/java/cn/xpeanut/ai/domain/yyy/service/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/adapter/port/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/adapter/repository/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/dao/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/dao/po/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/gateway/dto/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/gateway/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-infrastructure/src/main/java/cn/xpeanut/ai/infrastructure/redis/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/http/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/job/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-trigger/src/main/java/cn/xpeanut/ai/trigger/listener/package-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/common/Constants.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/enums/ResponseCode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-types/src/main/java/cn/xpeanut/ai/types/exception/AppException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/start.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/app/stop.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-app.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment-aliyun.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-environment.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/dev-ops/mysql/sql/xfg-frame-archetype.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    <list default="true" id="fc950731-9317-4cbe-a6ee-29c3ce3c136d" name="Changes" comment="feat: ai-agent API测试">
+      <change afterPath="$PROJECT_DIR$/ai-agent-scaffold-app/src/test/java/cn/xpeanut/ai/test/api/agent/SequentialAgentTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="1-init-project" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -89,9 +40,9 @@
       </MavenGeneralSettings>
     </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="3BL6dNW4bHvf310fCyc3bM9t1av" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true">
     <ConfirmationsSetting value="2" id="Add" />
@@ -103,10 +54,21 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.LangChain4jApiTest.executor": "Run",
+    "Application.LangChain4jToolTest.executor": "Run",
+    "Application.LoopAgentTest.executor": "Run",
+    "Application.SpringAiApiTest (1).executor": "Run",
+    "Application.SpringAiApiTest (2).executor": "Run",
+    "Application.SpringAiApiTest (3).executor": "Run",
+    "Application.SpringAiApiTest.executor": "Run",
+    "Application.SpringAiToolTest.executor": "Run",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "2-api-test",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -117,7 +79,72 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.LangChain4jToolTest">
+    <configuration name="LangChain4jApiTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.xpeanut.ai.test.api.model.LangChain4jApiTest" />
+      <module name="ai-agent-scaffold-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.xpeanut.ai.test.api.model.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LangChain4jToolTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.xpeanut.ai.test.api.tool.LangChain4jToolTest" />
+      <module name="ai-agent-scaffold-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.xpeanut.ai.test.api.tool.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoopAgentTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.xpeanut.ai.test.api.agent.LoopAgentTest" />
+      <module name="ai-agent-scaffold-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.xpeanut.ai.test.api.agent.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringAiApiTest (3)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.xpeanut.ai.test.api.model.SpringAiApiTest" />
+      <module name="ai-agent-scaffold-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.xpeanut.ai.test.api.model.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringAiToolTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cn.xpeanut.ai.test.api.tool.SpringAiToolTest" />
+      <module name="ai-agent-scaffold-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.xpeanut.ai.test.api.tool.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="ai-agent-scaffold-app" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="cn.xpeanut.ai.Application" />
@@ -125,6 +152,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LangChain4jToolTest" />
+        <item itemvalue="Application.SpringAiToolTest" />
+        <item itemvalue="Application.LoopAgentTest" />
+        <item itemvalue="Application.LangChain4jApiTest" />
+        <item itemvalue="Application.SpringAiApiTest (3)" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -134,12 +170,44 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1774256090242</updated>
-      <workItem from="1774256091295" duration="1033000" />
+      <workItem from="1774256091295" duration="12060000" />
     </task>
+    <task id="LOCAL-00001" summary="feat: ai-agent 脚手架项目初始化">
+      <option name="closed" value="true" />
+      <created>1774265290792</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774265290792</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: ai-agent API测试">
+      <option name="closed" value="true" />
+      <created>1774333601268</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774333601268</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-core" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.validation:jakarta.validation-api" />
+    <option featureType="dependencySupport" implementationName="java:io.projectreactor:reactor-core" />
+    <option featureType="dependencySupport" implementationName="java:javax.validation:validation-api" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-webmvc" />
+    <option featureType="dependencySupport" implementationName="java:org.projectlombok:lombok" />
+    <option featureType="dependencySupport" implementationName="java:junit:junit" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-websocket" />
+    <option featureType="dependencySupport" implementationName="java:io.grpc:grpc-api" />
+    <option featureType="dependencySupport" implementationName="java:io.reactivex.rxjava3:rxjava" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.ws.rs:jakarta.ws.rs-api" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-messaging" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.boot:spring-boot" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -154,5 +222,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="feat: ai-agent 脚手架项目初始化" />
+    <MESSAGE value="feat: ai-agent API测试" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: ai-agent API测试" />
   </component>
 </project>
